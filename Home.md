@@ -1,7 +1,6 @@
 # The Oracle
 ***
-
-##Project Authors
+## Project Authors
 Sharmila Kulkarni and Nikitha M
 
 
