@@ -24,4 +24,4 @@ The training and test datasets are in the form of sentences. The training set is
 3. HP Lovecraft abbreviated as **HPL**
 
 ## The procedure that we will be following
-We are using R programming to clean the data and run the algorithms. The first model that we will be choosing to implement is the Recurrent Neural Networks. This model is used because RNN makes use of memory to keep in mind the sequence of data. This becomes important for a sentence where the words must appear in a particular order for it to make sense. 
+We are using R programming to clean the data and run the algorithms. The first model that we will be choosing to implement is the Recursive Neural Networks. Recursive Neural Networks are normally used for processing Natural Language. Since our input to the system is in the form of sentences, we make use of RNN. 
