@@ -1,13 +1,13 @@
 ## Updates
 ### May 13th 2018
 - Implemented a simple model in R based on the frequency of the words
-- Accuracy of the model was only 11.345% with no other feature selected but the frequency of words
---
+- Accuracy of the model was only 11.345% with no other feature selected but the frequency of words was selected
+- The dataset is not big and just has 20,000 entries. This training set was split into 90% training and 10% training and validation set. Hence we could not get very high accuracy. 
+- Another point to consider when taking the frequency of the words alone as the main features for classification, is that the smaller common words such as 'a', 'the', 'and' do not add any way to the features but add noise to the classification
 
 - Getting familiar with TensorFlow and other tools required for the project
 - Cleaning of the training data for starting the feature extraction process
 - Installation of the libraries required for the data processing that has to be done
---
 
 - Planning to implement two models for the purpose of prediction:
 1. Recursive Neural Network with the sequence of the words being kept in mind
