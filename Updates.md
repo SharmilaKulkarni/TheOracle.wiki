@@ -3,6 +3,8 @@
 ***
 
 We decided to implement a simple model with bare minimum features in order to get a high level view of the training dataset. We used a linear regression model of the frequency of the various words found in the dataset. We performed cross validation to check the accuracy of the model. 
+
+These are the results we obtained from the experiment.
 ***
 - Implemented a simple model in R based on the frequency of the words
 - Accuracy of the model was only 11.345% with no other feature selected but the frequency of words was selected
