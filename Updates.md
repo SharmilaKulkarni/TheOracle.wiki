@@ -1,5 +1,7 @@
 ## Updates
 ### May 13th 2018
+We decided to implement a simple model with bare minimum features in order to get a high level view of the training dataset. We used a linear regression model of the frequency of the various words found in the dataset. We performed cross validation to check the accuracy of the model. 
+--
 - Implemented a simple model in R based on the frequency of the words
 - Accuracy of the model was only 11.345% with no other feature selected but the frequency of words was selected
 - The dataset is not big and just has 20,000 entries. This training set was split into 90% training and 10% training and validation set. Hence we could not get very high accuracy. 
