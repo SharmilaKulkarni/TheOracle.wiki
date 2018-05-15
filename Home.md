@@ -1,6 +1,6 @@
 # The Oracle
 ## Project Authors
-Sharmila Kulkarni and Nikitha M
+Sharmila Kulkarni and Nikitha Muddireddy
 
 
 ***
