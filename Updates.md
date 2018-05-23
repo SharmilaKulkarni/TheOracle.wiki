@@ -1,4 +1,14 @@
 ## Updates
+### May 22nd 2018
+- We pre-processed the data to treat all characters whether lowercase or uppercase as the same character.
+- We removed punctuation from the sentences such as ,.!'"
+- We validated the data by splitting the training set into 80% training and 20% validation.
+- We fed this data to a basic neural network and submitted the same to Kaggle.
+- The results we got are as follows: 
+1. Kaggle error 0.38374
+2. Kaggle rank 492
+ 
+***
 ### May 13th 2018
 ***
 
@@ -18,4 +28,4 @@ These are the results we obtained from the experiment.
 - Planning to implement two models for the purpose of prediction:
 1. Recursive Neural Network with the sequence of the words being kept in mind
 2. Pure Neural Network with the entire sentence fed into the network
-
+***
