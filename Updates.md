@@ -7,6 +7,8 @@
 - The results we got are as follows: 
 1. Kaggle error 0.38374
 2. Kaggle rank 492
+
+- Using the entire training set to train the model we got an error of 0.36969 an Kaggle rank 452
  
 ***
 ### May 13th 2018
