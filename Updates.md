@@ -1,4 +1,10 @@
 ## Updates
+### May 29th 2018
+- Instead of the Neural network we implemented Recurrent Neural Network specifically Long Short Term Memory (LSTM) network.
+- The data was fed to the network as raw sentences.
+- The number of hidden layers for the LSTM was first taken as 50 and then 100.
+- For when the number of layers was 50, we found that the training loss was 0.0709 but the actual score produced by Kaggle for the same was 0.87524.
+***
 ### May 22nd 2018
 - We pre-processed the data to treat all characters whether lowercase or uppercase as the same character.
 - We removed punctuation from the sentences such as ,.!'"
