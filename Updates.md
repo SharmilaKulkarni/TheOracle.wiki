@@ -1,4 +1,12 @@
 ## Updates
+### June 3rd 2018
+- LSTM model was found to be overfitting the data
+- Hence, number of neurons for each layer was reduced and the number of epochs were also reduced
+- Tested with hidden layer size of 12, 15, 18, 20, 30
+- The results were found to be best in the case when the number of neurons were 15 with a loss of 0.64. 
+- Other preprocessing techniques were also employed before feeding the Neural Network such as Stemming, Lemmatization and removal of Stopwords.
+- Tokenization was used to convert the words to integers
+***
 ### May 29th 2018
 - Instead of the Neural network we implemented Recurrent Neural Network specifically Long Short Term Memory (LSTM) network.
 - The data was fed to the network as raw sentences.
