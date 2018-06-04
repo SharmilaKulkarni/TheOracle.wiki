@@ -1,6 +1,6 @@
 ## Updates
 ### June 3rd 2018
-- LSTM model was found to be overfitting the data
+- LSTM model was found to be overfitting the training data
 - Hence, number of neurons for each layer was reduced and the number of epochs were also reduced
 - Tested with hidden layer size of 12, 15, 18, 20, 30
 - The results were found to be best in the case when the number of neurons were 15 with a loss of 0.64. 
